@@ -26,7 +26,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
   group = highlight_group,
   pattern = "*",
   callback = function()
-    vim.highlight.on_yank({
+    vim.hl.hl_op({
       higroup = "Visual", -- 高亮组，比如 "IncSearch", "Visual", "Search" 等
       timeout = 300       -- 高亮持续时间（毫秒）
     })
